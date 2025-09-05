@@ -1,0 +1,21 @@
+using System;
+
+namespace HelloWorld
+{
+  class MadLibsGame
+  {
+    static void Main(string[] args)
+    {
+        Console.Write("Enter an adjective: ");
+        string adjective = Console.ReadLine();
+
+        Console.Write("Enter a noun: ");
+        string noun = Console.ReadLine();
+
+        Console.Write("Enter a verb ending in -ing: ");
+        string verb = Console.ReadLine();
+
+        Console.WriteLine($"\nToday I saw a {adjective} {noun} {verb} in the park!");
+    }
+  }
+} 

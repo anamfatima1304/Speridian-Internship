@@ -1,0 +1,17 @@
+C:\Users\anam.fatima\Desktop\Speridian Internship\C#\Book\BookDemo1\BookDemo1\bin\Debug\net8.0\BookDemo1.exe
+C:\Users\anam.fatima\Desktop\Speridian Internship\C#\Book\BookDemo1\BookDemo1\bin\Debug\net8.0\BookDemo1.deps.json
+C:\Users\anam.fatima\Desktop\Speridian Internship\C#\Book\BookDemo1\BookDemo1\bin\Debug\net8.0\BookDemo1.runtimeconfig.json
+C:\Users\anam.fatima\Desktop\Speridian Internship\C#\Book\BookDemo1\BookDemo1\bin\Debug\net8.0\BookDemo1.dll
+C:\Users\anam.fatima\Desktop\Speridian Internship\C#\Book\BookDemo1\BookDemo1\bin\Debug\net8.0\BookDemo1.pdb
+C:\Users\anam.fatima\Desktop\Speridian Internship\C#\Book\BookDemo1\BookDemo1\obj\Debug\net8.0\BookDemo1.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\anam.fatima\Desktop\Speridian Internship\C#\Book\BookDemo1\BookDemo1\obj\Debug\net8.0\BookDemo1.AssemblyInfoInputs.cache
+C:\Users\anam.fatima\Desktop\Speridian Internship\C#\Book\BookDemo1\BookDemo1\obj\Debug\net8.0\BookDemo1.AssemblyInfo.cs
+C:\Users\anam.fatima\Desktop\Speridian Internship\C#\Book\BookDemo1\BookDemo1\obj\Debug\net8.0\BookDemo1.csproj.CoreCompileInputs.cache
+C:\Users\anam.fatima\Desktop\Speridian Internship\C#\Book\BookDemo1\BookDemo1\obj\Debug\net8.0\BookDemo1.dll
+C:\Users\anam.fatima\Desktop\Speridian Internship\C#\Book\BookDemo1\BookDemo1\obj\Debug\net8.0\refint\BookDemo1.dll
+C:\Users\anam.fatima\Desktop\Speridian Internship\C#\Book\BookDemo1\BookDemo1\obj\Debug\net8.0\BookDemo1.pdb
+C:\Users\anam.fatima\Desktop\Speridian Internship\C#\Book\BookDemo1\BookDemo1\obj\Debug\net8.0\BookDemo1.genruntimeconfig.cache
+C:\Users\anam.fatima\Desktop\Speridian Internship\C#\Book\BookDemo1\BookDemo1\obj\Debug\net8.0\ref\BookDemo1.dll
+C:\Users\anam.fatima\Desktop\Speridian Internship\C#\Book\BookDemo1\BookDemo1\bin\Debug\net8.0\Newtonsoft.Json.dll
+C:\Users\anam.fatima\Desktop\Speridian Internship\C#\Book\BookDemo1\BookDemo1\obj\Debug\net8.0\BookDemo1.csproj.AssemblyReference.cache
+C:\Users\anam.fatima\Desktop\Speridian Internship\C#\Book\BookDemo1\BookDemo1\obj\Debug\net8.0\BookDemo1.csproj.Up2Date

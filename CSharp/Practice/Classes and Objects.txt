@@ -1,0 +1,121 @@
+// Online C# Editor for free
+// Write, Edit and Run your C# code using C# Online Compiler
+
+using System;
+
+public class Program
+{
+    public static void Main(string[] args)
+    {
+        Book book1 = new Book();
+        book1.title = "The lost symbol";
+        book1.author = "Dan Brown";
+        book1.Pages = -90;
+        
+        Console.WriteLine(book1.title + "  by " + book1.author + " has " + book1.Pages);
+        
+        Book book2 = new Book("Ikigai");
+        book2.title = "Ikigai";
+        book2.author = "Anonymous";
+        book2.Pages = 890;
+        
+        Console.WriteLine(book2.title + "  by " + book2.author + " has " + book2.Pages);
+        Console.WriteLine("The book count is "+ Book.bookCount);
+        
+        Book book3 = new Book("Atomic Habits", "James Clear", 20);
+        Console.WriteLine("The book count is "+ Book.bookCount);
+        
+        Console.WriteLine(book3.title + " by " + book3.author + " has " + book3.Pages + " pages");
+        
+        // Using Object methods
+        book1.isExpensive();
+        book2.isExpensive();
+        book3.isExpensive();
+        
+        // Using static Methods
+        Book.Welcome();
+        
+        // Make class static the same way
+        
+        // Inheritance
+        Textbook textbook1 = new Textbook("Physics Book", "HC Verma", 600, "Physics");
+        Console.WriteLine(textbook1.title + " is a " + textbook1.Subject + " book by " + textbook1.author + " with " + textbook1.Pages + " pages.");
+        textbook1.isExpensive();
+        
+    }
+}
+
+public class Book
+{
+    public string title;
+    public string author;
+    private int pages;
+    
+    // Static Class Attributes
+    public static int bookCount = 0;
+    
+    // Constructors
+    public Book()
+    {
+        Console.WriteLine("A new book has been created!!!");
+        bookCount += 1;
+    }
+    public Book(string Name)
+    {
+        Console.WriteLine("A new book " + Name + " has been created!!!");
+        bookCount += 1;
+    }
+    public Book(string title, string author, int pages)
+    {
+        this.title = title;
+        this.author = author;
+        this.Pages = Pages;
+        Console.WriteLine("Book \"" + title + "\" by " + author + " with " + pages + " pages created.");
+        bookCount += 1;
+    }
+    
+    // Object Methods
+    public void isExpensive(){
+        if (pages>=500){
+            Console.WriteLine("It is expensive");
+        }
+        else{
+            Console.WriteLine("It is not that expensive");
+        } 
+    }
+    
+    // Getters and Setters
+    public int Pages
+    {
+        get { return pages; }
+        set
+        {
+            if (value > 0)
+            {
+                pages = value;
+            }
+            else
+            {
+                pages = 100; 
+                Console.WriteLine("Invalid page count. Setting to 100.");
+            }
+        }
+    }
+    
+    // Static Methods and Classes
+    public static void Welcome(){
+        Console.WriteLine("Welcome to Book World!!");
+    }
+}
+
+public class Textbook : Book
+{
+    public string Subject { get; set; }
+
+    public Textbook(string title, string author, int pages, string subject)
+        : base(title, author, pages)
+    {
+        Subject = subject;
+        Console.WriteLine("Textbook for " + subject + " created.");
+    }
+}

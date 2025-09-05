@@ -1,0 +1,15 @@
+﻿1 Harry Potter and the Sorcerer's Stone | 100 | £5.39 | 20 | 16/02/1998 13:45 | 978-3-16-148410-0:ED1 | FIC001: Fiction (Fantasy)
+2 The Hobbit | 10 | £1.39 | 20 | 17/02/1998 2:15PM | 978-0-00-745842-4 - ED2 | FIC002: Fiction (Adventure)
+3 To Kill a Mockingbird | 87 | £2.20 | 20 | 18/02/1998 6:45AM | 9780061120084-ED3 | FIC003
+4 1984 | 12 | £4.50 | 20 | 18/02/1998 10:00AM | 978-0451524935-ED1
+5 Pride and Prejudice (Hardcover) | 12 | £5.00 | 20 | 20/02/1998 7:45AM | 9780141439518:ED1 | FIC004: Fiction (Romance)
+6 The Catcher in the Rye | 8 | £9.99 | 20 | 21/02/1998 2:45PM | 978-0316769488 ED1 | FIC003: Fiction (Classic)
+7 The Great Gatsby | 10 | £1.39 | 20 | 21/02/1998 2:53PM | 978-0743273565 - ED2 | FIC005: Fiction (Drama)
+8 A Brief History of Time | 2 | £3.99 | 20 | 21/02/1998 2:57PM | 978-0553380163:ED1 SCI001: Contains whitespace
+9 Clean Code | 12 | £3.50 | 20 | 23/02/1998 09:12 | 978-0132350884-ED3 | TEC010: Programming
+10 Deep Work | 10 | £5.39 | 20 | 25/02/1998 11:00AM | 978-1455586691:ED1 | MOT001: Self-Help (Productivity)
+11 Atomic Habits | 1 | £5.39 | 20 | 25/02/1998 11:00AM | 978-0735211292:ED1 | MOT002: Self-Help (Habits)
+12 Thinking, Fast and Slow | 1 | £2.99 | 20 | 26/02/1998 05:16PM | 978-0374533557-ED2 | PSY001 Also contains whitespace
+13 The Alchemist (Collector's Ed.) | 15 | £6.99 | 20 | 27/02/1998 4:32PM | 978-0061122415:ED2 | FIC006: Fiction (Inspiration)
+14 Don Quixote | 1000 | £2.19 | 20 | 01/03/1998 09:15 | 978-0060934347:ED1 | FIC007: Fiction (Classic)
+15 War and Peace | 15 | £8.10 | 20 | 01/03/1998 10:35 | 978-0199232765:ED1 | FIC008: Fiction (Historical)

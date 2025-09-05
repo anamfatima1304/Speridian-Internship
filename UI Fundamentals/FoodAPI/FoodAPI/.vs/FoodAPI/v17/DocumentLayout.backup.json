@@ -1,0 +1,241 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\anam.fatima\\Desktop\\SperidianInternship\\UI Fundamentals\\FoodAPI\\FoodAPI\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{32A74D4A-BA13-41F6-8FB1-EAAA3414F593}|FoodDeliveryAPI\\FoodDeliveryAPI.csproj|c:\\users\\anam.fatima\\desktop\\speridianinternship\\ui fundamentals\\foodapi\\foodapi\\fooddeliveryapi\\controllers\\orderscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{32A74D4A-BA13-41F6-8FB1-EAAA3414F593}|FoodDeliveryAPI\\FoodDeliveryAPI.csproj|solutionrelative:fooddeliveryapi\\controllers\\orderscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{32A74D4A-BA13-41F6-8FB1-EAAA3414F593}|FoodDeliveryAPI\\FoodDeliveryAPI.csproj|c:\\users\\anam.fatima\\desktop\\speridianinternship\\ui fundamentals\\foodapi\\foodapi\\fooddeliveryapi\\models\\orders.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{32A74D4A-BA13-41F6-8FB1-EAAA3414F593}|FoodDeliveryAPI\\FoodDeliveryAPI.csproj|solutionrelative:fooddeliveryapi\\models\\orders.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{32A74D4A-BA13-41F6-8FB1-EAAA3414F593}|FoodDeliveryAPI\\FoodDeliveryAPI.csproj|c:\\users\\anam.fatima\\desktop\\speridianinternship\\ui fundamentals\\foodapi\\foodapi\\fooddeliveryapi\\models\\popularitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{32A74D4A-BA13-41F6-8FB1-EAAA3414F593}|FoodDeliveryAPI\\FoodDeliveryAPI.csproj|solutionrelative:fooddeliveryapi\\models\\popularitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{32A74D4A-BA13-41F6-8FB1-EAAA3414F593}|FoodDeliveryAPI\\FoodDeliveryAPI.csproj|c:\\users\\anam.fatima\\desktop\\speridianinternship\\ui fundamentals\\foodapi\\foodapi\\fooddeliveryapi\\controllers\\accountcontrollers.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{32A74D4A-BA13-41F6-8FB1-EAAA3414F593}|FoodDeliveryAPI\\FoodDeliveryAPI.csproj|solutionrelative:fooddeliveryapi\\controllers\\accountcontrollers.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{32A74D4A-BA13-41F6-8FB1-EAAA3414F593}|FoodDeliveryAPI\\FoodDeliveryAPI.csproj|c:\\users\\anam.fatima\\desktop\\speridianinternship\\ui fundamentals\\foodapi\\foodapi\\fooddeliveryapi\\controllers\\othercontrollers.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{32A74D4A-BA13-41F6-8FB1-EAAA3414F593}|FoodDeliveryAPI\\FoodDeliveryAPI.csproj|solutionrelative:fooddeliveryapi\\controllers\\othercontrollers.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{32A74D4A-BA13-41F6-8FB1-EAAA3414F593}|FoodDeliveryAPI\\FoodDeliveryAPI.csproj|c:\\users\\anam.fatima\\desktop\\speridianinternship\\ui fundamentals\\foodapi\\foodapi\\fooddeliveryapi\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{32A74D4A-BA13-41F6-8FB1-EAAA3414F593}|FoodDeliveryAPI\\FoodDeliveryAPI.csproj|solutionrelative:fooddeliveryapi\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{32A74D4A-BA13-41F6-8FB1-EAAA3414F593}|FoodDeliveryAPI\\FoodDeliveryAPI.csproj|c:\\users\\anam.fatima\\desktop\\speridianinternship\\ui fundamentals\\foodapi\\foodapi\\fooddeliveryapi\\models\\special.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{32A74D4A-BA13-41F6-8FB1-EAAA3414F593}|FoodDeliveryAPI\\FoodDeliveryAPI.csproj|solutionrelative:fooddeliveryapi\\models\\special.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{32A74D4A-BA13-41F6-8FB1-EAAA3414F593}|FoodDeliveryAPI\\FoodDeliveryAPI.csproj|c:\\users\\anam.fatima\\desktop\\speridianinternship\\ui fundamentals\\foodapi\\foodapi\\fooddeliveryapi\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{32A74D4A-BA13-41F6-8FB1-EAAA3414F593}|FoodDeliveryAPI\\FoodDeliveryAPI.csproj|solutionrelative:fooddeliveryapi\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{32A74D4A-BA13-41F6-8FB1-EAAA3414F593}|FoodDeliveryAPI\\FoodDeliveryAPI.csproj|c:\\users\\anam.fatima\\desktop\\speridianinternship\\ui fundamentals\\foodapi\\foodapi\\fooddeliveryapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{32A74D4A-BA13-41F6-8FB1-EAAA3414F593}|FoodDeliveryAPI\\FoodDeliveryAPI.csproj|solutionrelative:fooddeliveryapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{32A74D4A-BA13-41F6-8FB1-EAAA3414F593}|FoodDeliveryAPI\\FoodDeliveryAPI.csproj|c:\\users\\anam.fatima\\desktop\\speridianinternship\\ui fundamentals\\foodapi\\foodapi\\fooddeliveryapi\\models\\galleryitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{32A74D4A-BA13-41F6-8FB1-EAAA3414F593}|FoodDeliveryAPI\\FoodDeliveryAPI.csproj|solutionrelative:fooddeliveryapi\\models\\galleryitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{32A74D4A-BA13-41F6-8FB1-EAAA3414F593}|FoodDeliveryAPI\\FoodDeliveryAPI.csproj|c:\\users\\anam.fatima\\desktop\\speridianinternship\\ui fundamentals\\foodapi\\foodapi\\fooddeliveryapi\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{32A74D4A-BA13-41F6-8FB1-EAAA3414F593}|FoodDeliveryAPI\\FoodDeliveryAPI.csproj|solutionrelative:fooddeliveryapi\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{32A74D4A-BA13-41F6-8FB1-EAAA3414F593}|FoodDeliveryAPI\\FoodDeliveryAPI.csproj|c:\\users\\anam.fatima\\desktop\\speridianinternship\\ui fundamentals\\foodapi\\foodapi\\fooddeliveryapi\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{32A74D4A-BA13-41F6-8FB1-EAAA3414F593}|FoodDeliveryAPI\\FoodDeliveryAPI.csproj|solutionrelative:fooddeliveryapi\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{32A74D4A-BA13-41F6-8FB1-EAAA3414F593}|FoodDeliveryAPI\\FoodDeliveryAPI.csproj|c:\\users\\anam.fatima\\desktop\\speridianinternship\\ui fundamentals\\foodapi\\foodapi\\fooddeliveryapi\\models\\review.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{32A74D4A-BA13-41F6-8FB1-EAAA3414F593}|FoodDeliveryAPI\\FoodDeliveryAPI.csproj|solutionrelative:fooddeliveryapi\\models\\review.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 7,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "PopularItem.cs",
+              "DocumentMoniker": "C:\\Users\\anam.fatima\\Desktop\\SperidianInternship\\UI Fundamentals\\FoodAPI\\FoodAPI\\FoodDeliveryAPI\\Models\\PopularItem.cs",
+              "RelativeDocumentMoniker": "FoodDeliveryAPI\\Models\\PopularItem.cs",
+              "ToolTip": "C:\\Users\\anam.fatima\\Desktop\\SperidianInternship\\UI Fundamentals\\FoodAPI\\FoodAPI\\FoodDeliveryAPI\\Models\\PopularItem.cs",
+              "RelativeToolTip": "FoodDeliveryAPI\\Models\\PopularItem.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-15T12:25:12.833Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "AccountControllers.cs",
+              "DocumentMoniker": "C:\\Users\\anam.fatima\\Desktop\\SperidianInternship\\UI Fundamentals\\FoodAPI\\FoodAPI\\FoodDeliveryAPI\\Controllers\\AccountControllers.cs",
+              "RelativeDocumentMoniker": "FoodDeliveryAPI\\Controllers\\AccountControllers.cs",
+              "ToolTip": "C:\\Users\\anam.fatima\\Desktop\\SperidianInternship\\UI Fundamentals\\FoodAPI\\FoodAPI\\FoodDeliveryAPI\\Controllers\\AccountControllers.cs",
+              "RelativeToolTip": "FoodDeliveryAPI\\Controllers\\AccountControllers.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAAwAgAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-15T11:36:20.038Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "AppDBContext.cs",
+              "DocumentMoniker": "C:\\Users\\anam.fatima\\Desktop\\SperidianInternship\\UI Fundamentals\\FoodAPI\\FoodAPI\\FoodDeliveryAPI\\Data\\AppDBContext.cs",
+              "RelativeDocumentMoniker": "FoodDeliveryAPI\\Data\\AppDBContext.cs",
+              "ToolTip": "C:\\Users\\anam.fatima\\Desktop\\SperidianInternship\\UI Fundamentals\\FoodAPI\\FoodAPI\\FoodDeliveryAPI\\Data\\AppDBContext.cs",
+              "RelativeToolTip": "FoodDeliveryAPI\\Data\\AppDBContext.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAABQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-15T11:36:18.572Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "GalleryItem.cs",
+              "DocumentMoniker": "C:\\Users\\anam.fatima\\Desktop\\SperidianInternship\\UI Fundamentals\\FoodAPI\\FoodAPI\\FoodDeliveryAPI\\Models\\GalleryItem.cs",
+              "RelativeDocumentMoniker": "FoodDeliveryAPI\\Models\\GalleryItem.cs",
+              "ToolTip": "C:\\Users\\anam.fatima\\Desktop\\SperidianInternship\\UI Fundamentals\\FoodAPI\\FoodAPI\\FoodDeliveryAPI\\Models\\GalleryItem.cs",
+              "RelativeToolTip": "FoodDeliveryAPI\\Models\\GalleryItem.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-15T11:35:36.301Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "OtherControllers.cs",
+              "DocumentMoniker": "C:\\Users\\anam.fatima\\Desktop\\SperidianInternship\\UI Fundamentals\\FoodAPI\\FoodAPI\\FoodDeliveryAPI\\Controllers\\OtherControllers.cs",
+              "RelativeDocumentMoniker": "FoodDeliveryAPI\\Controllers\\OtherControllers.cs",
+              "ToolTip": "C:\\Users\\anam.fatima\\Desktop\\SperidianInternship\\UI Fundamentals\\FoodAPI\\FoodAPI\\FoodDeliveryAPI\\Controllers\\OtherControllers.cs",
+              "RelativeToolTip": "FoodDeliveryAPI\\Controllers\\OtherControllers.cs",
+              "ViewState": "AgIAAEMAAAAAAAAAAADwv0wAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-15T11:24:28.533Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\anam.fatima\\Desktop\\SperidianInternship\\UI Fundamentals\\FoodAPI\\FoodAPI\\FoodDeliveryAPI\\Program.cs",
+              "RelativeDocumentMoniker": "FoodDeliveryAPI\\Program.cs",
+              "ToolTip": "C:\\Users\\anam.fatima\\Desktop\\SperidianInternship\\UI Fundamentals\\FoodAPI\\FoodAPI\\FoodDeliveryAPI\\Program.cs",
+              "RelativeToolTip": "FoodDeliveryAPI\\Program.cs",
+              "ViewState": "AgIAABsAAAAAAAAAAADwvyUAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-15T11:19:24.608Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "OrdersController.cs",
+              "DocumentMoniker": "C:\\Users\\anam.fatima\\Desktop\\SperidianInternship\\UI Fundamentals\\FoodAPI\\FoodAPI\\FoodDeliveryAPI\\Controllers\\OrdersController.cs",
+              "RelativeDocumentMoniker": "FoodDeliveryAPI\\Controllers\\OrdersController.cs",
+              "ToolTip": "C:\\Users\\anam.fatima\\Desktop\\SperidianInternship\\UI Fundamentals\\FoodAPI\\FoodAPI\\FoodDeliveryAPI\\Controllers\\OrdersController.cs",
+              "RelativeToolTip": "FoodDeliveryAPI\\Controllers\\OrdersController.cs",
+              "ViewState": "AgIAAFMAAAAAAAAAAAAIwHMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-18T08:24:44.973Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Orders.cs",
+              "DocumentMoniker": "C:\\Users\\anam.fatima\\Desktop\\SperidianInternship\\UI Fundamentals\\FoodAPI\\FoodAPI\\FoodDeliveryAPI\\Models\\Orders.cs",
+              "RelativeDocumentMoniker": "FoodDeliveryAPI\\Models\\Orders.cs",
+              "ToolTip": "C:\\Users\\anam.fatima\\Desktop\\SperidianInternship\\UI Fundamentals\\FoodAPI\\FoodAPI\\FoodDeliveryAPI\\Models\\Orders.cs",
+              "RelativeToolTip": "FoodDeliveryAPI\\Models\\Orders.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-18T08:23:46.554Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Review.cs",
+              "DocumentMoniker": "C:\\Users\\anam.fatima\\Desktop\\SperidianInternship\\UI Fundamentals\\FoodAPI\\FoodAPI\\FoodDeliveryAPI\\Models\\Review.cs",
+              "RelativeDocumentMoniker": "FoodDeliveryAPI\\Models\\Review.cs",
+              "ToolTip": "C:\\Users\\anam.fatima\\Desktop\\SperidianInternship\\UI Fundamentals\\FoodAPI\\FoodAPI\\FoodDeliveryAPI\\Models\\Review.cs",
+              "RelativeToolTip": "FoodDeliveryAPI\\Models\\Review.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-18T05:18:43.892Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "C:\\Users\\anam.fatima\\Desktop\\SperidianInternship\\UI Fundamentals\\FoodAPI\\FoodAPI\\FoodDeliveryAPI\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "FoodDeliveryAPI\\Properties\\launchSettings.json",
+              "ToolTip": "C:\\Users\\anam.fatima\\Desktop\\SperidianInternship\\UI Fundamentals\\FoodAPI\\FoodAPI\\FoodDeliveryAPI\\Properties\\launchSettings.json",
+              "RelativeToolTip": "FoodDeliveryAPI\\Properties\\launchSettings.json",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAABsAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-08-18T05:21:38.737Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Special.cs",
+              "DocumentMoniker": "C:\\Users\\anam.fatima\\Desktop\\SperidianInternship\\UI Fundamentals\\FoodAPI\\FoodAPI\\FoodDeliveryAPI\\Models\\Special.cs",
+              "RelativeDocumentMoniker": "FoodDeliveryAPI\\Models\\Special.cs",
+              "ToolTip": "C:\\Users\\anam.fatima\\Desktop\\SperidianInternship\\UI Fundamentals\\FoodAPI\\FoodAPI\\FoodDeliveryAPI\\Models\\Special.cs",
+              "RelativeToolTip": "FoodDeliveryAPI\\Models\\Special.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-18T05:18:46.617Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\anam.fatima\\Desktop\\SperidianInternship\\UI Fundamentals\\FoodAPI\\FoodAPI\\FoodDeliveryAPI\\appsettings.json",
+              "RelativeDocumentMoniker": "FoodDeliveryAPI\\appsettings.json",
+              "ToolTip": "C:\\Users\\anam.fatima\\Desktop\\SperidianInternship\\UI Fundamentals\\FoodAPI\\FoodAPI\\FoodDeliveryAPI\\appsettings.json",
+              "RelativeToolTip": "FoodDeliveryAPI\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-08-18T07:55:09.732Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "User.cs",
+              "DocumentMoniker": "C:\\Users\\anam.fatima\\Desktop\\SperidianInternship\\UI Fundamentals\\FoodAPI\\FoodAPI\\FoodDeliveryAPI\\Models\\User.cs",
+              "RelativeDocumentMoniker": "FoodDeliveryAPI\\Models\\User.cs",
+              "ToolTip": "C:\\Users\\anam.fatima\\Desktop\\SperidianInternship\\UI Fundamentals\\FoodAPI\\FoodAPI\\FoodDeliveryAPI\\Models\\User.cs",
+              "RelativeToolTip": "FoodDeliveryAPI\\Models\\User.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-18T05:18:49.09Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<package xmlns="http://schemas.microsoft.com/packaging/2012/06/nuspec.xsd">
+  <metadata>
+    <id>ClassLibrary</id>
+    <version>1.0.0</version>
+    <authors>ClassLibrary</authors>
+    <description>Package Description</description>
+    <repository type="git" />
+    <dependencies>
+      <group targetFramework="net8.0">
+        <dependency id="Humanizer.Core" version="2.14.1" exclude="Build,Analyzers" />
+      </group>
+    </dependencies>
+  </metadata>
+  <files>
+    <file src="C:\Users\anam.fatima\Desktop\SperidianInternship\CSharp\Book\Book_CSharp\ClassLibrary\bin\Debug\net8.0\ClassLibrary.runtimeconfig.json" target="lib\net8.0\ClassLibrary.runtimeconfig.json" />
+    <file src="C:\Users\anam.fatima\Desktop\SperidianInternship\CSharp\Book\Book_CSharp\ClassLibrary\bin\Debug\net8.0\ClassLibrary.dll" target="lib\net8.0\ClassLibrary.dll" />
+  </files>
+</package>

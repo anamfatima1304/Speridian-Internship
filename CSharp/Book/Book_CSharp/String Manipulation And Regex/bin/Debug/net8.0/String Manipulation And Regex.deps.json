@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v8.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v8.0": {
+      "String Manipulation And Regex/1.0.0": {
+        "runtime": {
+          "String Manipulation And Regex.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "String Manipulation And Regex/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

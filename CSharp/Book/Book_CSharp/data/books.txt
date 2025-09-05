@@ -1,0 +1,10 @@
+Title: The Silent Patient; Author: Alex Michaelides; Pages: 336; Price: 24.99; Published: 05/02/2019; Genre: Mystery; Available: True;
+Title: Educated; Author: Tara Westover; Pages: 352; Price: 19.99; Published: 20/02/2018; Genre: Biography; Available: True;
+Title: Sapiens: A Brief History of Humankind; Author: Yuval Noah Harari; Pages: 498; Price: 29.95; Published: 04/09/2014; Genre: History; Available: True;
+Title: The Midnight Library; Author: Matt Haig; Pages: 304; Price: 21.00; Published: 13/08/2020; Genre: Fiction; Available: False;
+Title: Atomic Habits; Author: James Clear; Pages: 320; Price: 17.99; Published: 16/10/2018; Genre: SelfHelp; Available: True;
+Title: A Brief History of Time; Author: Stephen Hawking; Pages: 212; Price: 25.50; Published: 01/04/1988; Genre: Science; Available: False;
+Title: Becoming; Author: Michelle Obama; Pages: 448; Price: 18.00; Published: 13/11/2018; Genre: Biography; Available: True;
+Title: The Great Gatsby; Author: F. Scott Fitzgerald; Pages: 180; Price: 14.00; Published: 10/04/1925; Genre: Fiction; Available: True;
+Title: Harry Potter and the Philosopher's Stone; Author: J.K. Rowling; Pages: 223; Price: 20.00; Published: 26/06/1997; Genre: Fantasy; Available: True;
+Title: The 5 AM Club; Author: Robin Sharma; Pages: 336; Price: 15.00; Published: 04/12/2018; Genre: SelfHelp; Available: True;

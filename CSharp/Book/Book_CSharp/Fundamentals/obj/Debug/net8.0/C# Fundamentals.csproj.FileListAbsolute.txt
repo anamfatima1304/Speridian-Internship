@@ -1,0 +1,17 @@
+C:\Users\anam.fatima\Desktop\Speridian Internship\C#\Book\BookDemo1\BookDemo1\bin\Debug\net8.0\C# Fundamentals.exe
+C:\Users\anam.fatima\Desktop\Speridian Internship\C#\Book\BookDemo1\BookDemo1\bin\Debug\net8.0\C# Fundamentals.deps.json
+C:\Users\anam.fatima\Desktop\Speridian Internship\C#\Book\BookDemo1\BookDemo1\bin\Debug\net8.0\C# Fundamentals.runtimeconfig.json
+C:\Users\anam.fatima\Desktop\Speridian Internship\C#\Book\BookDemo1\BookDemo1\bin\Debug\net8.0\C# Fundamentals.dll
+C:\Users\anam.fatima\Desktop\Speridian Internship\C#\Book\BookDemo1\BookDemo1\bin\Debug\net8.0\C# Fundamentals.pdb
+C:\Users\anam.fatima\Desktop\Speridian Internship\C#\Book\BookDemo1\BookDemo1\bin\Debug\net8.0\Newtonsoft.Json.dll
+C:\Users\anam.fatima\Desktop\Speridian Internship\C#\Book\BookDemo1\BookDemo1\obj\Debug\net8.0\C# Fundamentals.csproj.AssemblyReference.cache
+C:\Users\anam.fatima\Desktop\Speridian Internship\C#\Book\BookDemo1\BookDemo1\obj\Debug\net8.0\C# Fundamentals.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\anam.fatima\Desktop\Speridian Internship\C#\Book\BookDemo1\BookDemo1\obj\Debug\net8.0\C# Fundamentals.AssemblyInfoInputs.cache
+C:\Users\anam.fatima\Desktop\Speridian Internship\C#\Book\BookDemo1\BookDemo1\obj\Debug\net8.0\C# Fundamentals.AssemblyInfo.cs
+C:\Users\anam.fatima\Desktop\Speridian Internship\C#\Book\BookDemo1\BookDemo1\obj\Debug\net8.0\C# Fundamentals.csproj.CoreCompileInputs.cache
+C:\Users\anam.fatima\Desktop\Speridian Internship\C#\Book\BookDemo1\BookDemo1\obj\Debug\net8.0\C# Funda.20758164.Up2Date
+C:\Users\anam.fatima\Desktop\Speridian Internship\C#\Book\BookDemo1\BookDemo1\obj\Debug\net8.0\C# Fundamentals.dll
+C:\Users\anam.fatima\Desktop\Speridian Internship\C#\Book\BookDemo1\BookDemo1\obj\Debug\net8.0\refint\C# Fundamentals.dll
+C:\Users\anam.fatima\Desktop\Speridian Internship\C#\Book\BookDemo1\BookDemo1\obj\Debug\net8.0\C# Fundamentals.pdb
+C:\Users\anam.fatima\Desktop\Speridian Internship\C#\Book\BookDemo1\BookDemo1\obj\Debug\net8.0\C# Fundamentals.genruntimeconfig.cache
+C:\Users\anam.fatima\Desktop\Speridian Internship\C#\Book\BookDemo1\BookDemo1\obj\Debug\net8.0\ref\C# Fundamentals.dll

@@ -1,0 +1,14 @@
+C:\Users\anam.fatima\Desktop\Speridian Internship\C#\Book\Book_C#\ErrorHandling\bin\Release\net8.0\ErrorHandling.exe
+C:\Users\anam.fatima\Desktop\Speridian Internship\C#\Book\Book_C#\ErrorHandling\bin\Release\net8.0\ErrorHandling.deps.json
+C:\Users\anam.fatima\Desktop\Speridian Internship\C#\Book\Book_C#\ErrorHandling\bin\Release\net8.0\ErrorHandling.runtimeconfig.json
+C:\Users\anam.fatima\Desktop\Speridian Internship\C#\Book\Book_C#\ErrorHandling\bin\Release\net8.0\ErrorHandling.dll
+C:\Users\anam.fatima\Desktop\Speridian Internship\C#\Book\Book_C#\ErrorHandling\bin\Release\net8.0\ErrorHandling.pdb
+C:\Users\anam.fatima\Desktop\Speridian Internship\C#\Book\Book_C#\ErrorHandling\obj\Release\net8.0\ErrorHandling.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\anam.fatima\Desktop\Speridian Internship\C#\Book\Book_C#\ErrorHandling\obj\Release\net8.0\ErrorHandling.AssemblyInfoInputs.cache
+C:\Users\anam.fatima\Desktop\Speridian Internship\C#\Book\Book_C#\ErrorHandling\obj\Release\net8.0\ErrorHandling.AssemblyInfo.cs
+C:\Users\anam.fatima\Desktop\Speridian Internship\C#\Book\Book_C#\ErrorHandling\obj\Release\net8.0\ErrorHandling.csproj.CoreCompileInputs.cache
+C:\Users\anam.fatima\Desktop\Speridian Internship\C#\Book\Book_C#\ErrorHandling\obj\Release\net8.0\ErrorHandling.dll
+C:\Users\anam.fatima\Desktop\Speridian Internship\C#\Book\Book_C#\ErrorHandling\obj\Release\net8.0\refint\ErrorHandling.dll
+C:\Users\anam.fatima\Desktop\Speridian Internship\C#\Book\Book_C#\ErrorHandling\obj\Release\net8.0\ErrorHandling.pdb
+C:\Users\anam.fatima\Desktop\Speridian Internship\C#\Book\Book_C#\ErrorHandling\obj\Release\net8.0\ErrorHandling.genruntimeconfig.cache
+C:\Users\anam.fatima\Desktop\Speridian Internship\C#\Book\Book_C#\ErrorHandling\obj\Release\net8.0\ref\ErrorHandling.dll

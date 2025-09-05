@@ -1,0 +1,28 @@
+C:\Users\anam.fatima\Desktop\Speridian Internship\C#\Book\Book_C#\String Manipulation And Regex\bin\Debug\net8.0\String Manipulation And Regex.exe
+C:\Users\anam.fatima\Desktop\Speridian Internship\C#\Book\Book_C#\String Manipulation And Regex\bin\Debug\net8.0\String Manipulation And Regex.deps.json
+C:\Users\anam.fatima\Desktop\Speridian Internship\C#\Book\Book_C#\String Manipulation And Regex\bin\Debug\net8.0\String Manipulation And Regex.runtimeconfig.json
+C:\Users\anam.fatima\Desktop\Speridian Internship\C#\Book\Book_C#\String Manipulation And Regex\bin\Debug\net8.0\String Manipulation And Regex.dll
+C:\Users\anam.fatima\Desktop\Speridian Internship\C#\Book\Book_C#\String Manipulation And Regex\bin\Debug\net8.0\String Manipulation And Regex.pdb
+C:\Users\anam.fatima\Desktop\Speridian Internship\C#\Book\Book_C#\String Manipulation And Regex\obj\Debug\net8.0\String Manipulation And Regex.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\anam.fatima\Desktop\Speridian Internship\C#\Book\Book_C#\String Manipulation And Regex\obj\Debug\net8.0\String Manipulation And Regex.AssemblyInfoInputs.cache
+C:\Users\anam.fatima\Desktop\Speridian Internship\C#\Book\Book_C#\String Manipulation And Regex\obj\Debug\net8.0\String Manipulation And Regex.AssemblyInfo.cs
+C:\Users\anam.fatima\Desktop\Speridian Internship\C#\Book\Book_C#\String Manipulation And Regex\obj\Debug\net8.0\String Manipulation And Regex.csproj.CoreCompileInputs.cache
+C:\Users\anam.fatima\Desktop\Speridian Internship\C#\Book\Book_C#\String Manipulation And Regex\obj\Debug\net8.0\String Manipulation And Regex.dll
+C:\Users\anam.fatima\Desktop\Speridian Internship\C#\Book\Book_C#\String Manipulation And Regex\obj\Debug\net8.0\refint\String Manipulation And Regex.dll
+C:\Users\anam.fatima\Desktop\Speridian Internship\C#\Book\Book_C#\String Manipulation And Regex\obj\Debug\net8.0\String Manipulation And Regex.pdb
+C:\Users\anam.fatima\Desktop\Speridian Internship\C#\Book\Book_C#\String Manipulation And Regex\obj\Debug\net8.0\String Manipulation And Regex.genruntimeconfig.cache
+C:\Users\anam.fatima\Desktop\Speridian Internship\C#\Book\Book_C#\String Manipulation And Regex\obj\Debug\net8.0\ref\String Manipulation And Regex.dll
+C:\Users\anam.fatima\Desktop\SperidianInternship\CSharp\Book\Book_CSharp\String Manipulation And Regex\bin\Debug\net8.0\String Manipulation And Regex.exe
+C:\Users\anam.fatima\Desktop\SperidianInternship\CSharp\Book\Book_CSharp\String Manipulation And Regex\bin\Debug\net8.0\String Manipulation And Regex.deps.json
+C:\Users\anam.fatima\Desktop\SperidianInternship\CSharp\Book\Book_CSharp\String Manipulation And Regex\bin\Debug\net8.0\String Manipulation And Regex.runtimeconfig.json
+C:\Users\anam.fatima\Desktop\SperidianInternship\CSharp\Book\Book_CSharp\String Manipulation And Regex\bin\Debug\net8.0\String Manipulation And Regex.dll
+C:\Users\anam.fatima\Desktop\SperidianInternship\CSharp\Book\Book_CSharp\String Manipulation And Regex\bin\Debug\net8.0\String Manipulation And Regex.pdb
+C:\Users\anam.fatima\Desktop\SperidianInternship\CSharp\Book\Book_CSharp\String Manipulation And Regex\obj\Debug\net8.0\String Manipulation And Regex.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\anam.fatima\Desktop\SperidianInternship\CSharp\Book\Book_CSharp\String Manipulation And Regex\obj\Debug\net8.0\String Manipulation And Regex.AssemblyInfoInputs.cache
+C:\Users\anam.fatima\Desktop\SperidianInternship\CSharp\Book\Book_CSharp\String Manipulation And Regex\obj\Debug\net8.0\String Manipulation And Regex.AssemblyInfo.cs
+C:\Users\anam.fatima\Desktop\SperidianInternship\CSharp\Book\Book_CSharp\String Manipulation And Regex\obj\Debug\net8.0\String Manipulation And Regex.csproj.CoreCompileInputs.cache
+C:\Users\anam.fatima\Desktop\SperidianInternship\CSharp\Book\Book_CSharp\String Manipulation And Regex\obj\Debug\net8.0\String Manipulation And Regex.dll
+C:\Users\anam.fatima\Desktop\SperidianInternship\CSharp\Book\Book_CSharp\String Manipulation And Regex\obj\Debug\net8.0\refint\String Manipulation And Regex.dll
+C:\Users\anam.fatima\Desktop\SperidianInternship\CSharp\Book\Book_CSharp\String Manipulation And Regex\obj\Debug\net8.0\String Manipulation And Regex.pdb
+C:\Users\anam.fatima\Desktop\SperidianInternship\CSharp\Book\Book_CSharp\String Manipulation And Regex\obj\Debug\net8.0\String Manipulation And Regex.genruntimeconfig.cache
+C:\Users\anam.fatima\Desktop\SperidianInternship\CSharp\Book\Book_CSharp\String Manipulation And Regex\obj\Debug\net8.0\ref\String Manipulation And Regex.dll

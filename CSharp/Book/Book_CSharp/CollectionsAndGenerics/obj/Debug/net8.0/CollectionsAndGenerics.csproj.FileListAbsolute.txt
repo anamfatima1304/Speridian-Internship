@@ -1,0 +1,14 @@
+C:\Users\anam.fatima\Desktop\SperidianInternship\CSharp\Book\Book_CSharp\CollectionsAndGenerics\bin\Debug\net8.0\CollectionsAndGenerics.exe
+C:\Users\anam.fatima\Desktop\SperidianInternship\CSharp\Book\Book_CSharp\CollectionsAndGenerics\bin\Debug\net8.0\CollectionsAndGenerics.deps.json
+C:\Users\anam.fatima\Desktop\SperidianInternship\CSharp\Book\Book_CSharp\CollectionsAndGenerics\bin\Debug\net8.0\CollectionsAndGenerics.runtimeconfig.json
+C:\Users\anam.fatima\Desktop\SperidianInternship\CSharp\Book\Book_CSharp\CollectionsAndGenerics\bin\Debug\net8.0\CollectionsAndGenerics.dll
+C:\Users\anam.fatima\Desktop\SperidianInternship\CSharp\Book\Book_CSharp\CollectionsAndGenerics\bin\Debug\net8.0\CollectionsAndGenerics.pdb
+C:\Users\anam.fatima\Desktop\SperidianInternship\CSharp\Book\Book_CSharp\CollectionsAndGenerics\obj\Debug\net8.0\CollectionsAndGenerics.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\anam.fatima\Desktop\SperidianInternship\CSharp\Book\Book_CSharp\CollectionsAndGenerics\obj\Debug\net8.0\CollectionsAndGenerics.AssemblyInfoInputs.cache
+C:\Users\anam.fatima\Desktop\SperidianInternship\CSharp\Book\Book_CSharp\CollectionsAndGenerics\obj\Debug\net8.0\CollectionsAndGenerics.AssemblyInfo.cs
+C:\Users\anam.fatima\Desktop\SperidianInternship\CSharp\Book\Book_CSharp\CollectionsAndGenerics\obj\Debug\net8.0\CollectionsAndGenerics.csproj.CoreCompileInputs.cache
+C:\Users\anam.fatima\Desktop\SperidianInternship\CSharp\Book\Book_CSharp\CollectionsAndGenerics\obj\Debug\net8.0\CollectionsAndGenerics.dll
+C:\Users\anam.fatima\Desktop\SperidianInternship\CSharp\Book\Book_CSharp\CollectionsAndGenerics\obj\Debug\net8.0\refint\CollectionsAndGenerics.dll
+C:\Users\anam.fatima\Desktop\SperidianInternship\CSharp\Book\Book_CSharp\CollectionsAndGenerics\obj\Debug\net8.0\CollectionsAndGenerics.pdb
+C:\Users\anam.fatima\Desktop\SperidianInternship\CSharp\Book\Book_CSharp\CollectionsAndGenerics\obj\Debug\net8.0\CollectionsAndGenerics.genruntimeconfig.cache
+C:\Users\anam.fatima\Desktop\SperidianInternship\CSharp\Book\Book_CSharp\CollectionsAndGenerics\obj\Debug\net8.0\ref\CollectionsAndGenerics.dll

@@ -1,0 +1,104 @@
+using System;
+
+namespace HelloWorld
+{
+  class Program
+  {
+    static void Main(string[] args)
+    {
+    // Printing the first Line
+    Console.WriteLine();
+      Console.WriteLine("Working with Printing");
+      Console.WriteLine("Hello World!");  
+      
+      // Creating a Shape
+       Console.WriteLine("   /|");
+       Console.WriteLine("  / |");
+       Console.WriteLine(" /  |");
+       Console.WriteLine("/___|");
+       
+       // Variables
+       string CharacterName = "George";
+       string Programminglanguage = "C#";
+       
+       Console.WriteLine();
+      Console.WriteLine("Working with Variables");
+       Console.WriteLine("Hi, He is " + CharacterName);
+       Console.WriteLine(CharacterName + " loves " + Programminglanguage);
+       Console.WriteLine("John has been learning " + Programminglanguage + " since he is 7.");
+       Console.WriteLine("John love creating games with " + Programminglanguage);
+      
+      // Data Types
+	  string phrase = "Wonderful work";
+      char grade = 'A';
+      int number = 97;
+      // float, double, decimal
+      float percentage = 0.97f;
+      double gpa = 3.67;
+      bool isPass = true;
+  
+  	  Console.WriteLine();
+      Console.WriteLine("Working with Data Types");
+      Console.WriteLine(phrase + "! You scored " + number + " marks which is " + percentage + "%." +
+            " Your GPA is " + gpa + ", grade is '" + grade +
+            "', and pass status is " + isPass + ".");
+      
+      // Strings
+      Console.WriteLine();
+      Console.WriteLine("Working with Strings");
+      Console.WriteLine("Adding a new line \n between the lines.");
+      Console.WriteLine("Concatenating this string " + " with this one");
+      
+      phrase = "hello there, how are you?";
+      
+      Console.WriteLine("The length of phrase is " + phrase.Length);
+      Console.WriteLine("The upper case of phrase is " + phrase.ToUpper());
+      Console.WriteLine("The lower case of phrase is " + phrase.ToLower());
+      Console.WriteLine("Seeing if phrase contains \"you\" " + phrase.Contains("you"));
+      Console.WriteLine("The first leter of phrase is " + phrase[0]);
+      Console.WriteLine("The fifth leter of phrase is " + phrase[4]);
+      Console.WriteLine("The index of \"you\" in phrase is " + phrase.IndexOf("you1")); 
+      Console.WriteLine("The words at index 3 to 8 are " + phrase.Substring(3,8)); 
+      
+      // Numbers
+      Console.WriteLine();
+      Console.WriteLine("Working with Numbers");
+      
+      int num1 = 7;
+      int num2 = 9;
+      
+      Console.WriteLine("The num1 and num2 are " + num1 + " and " + num2);
+      Console.WriteLine("The addition of num1 and num2 is " + (num1+num2));
+      Console.WriteLine("The subtraction of num1 and num2 is " + (num1-num2));
+      Console.WriteLine("The multiplication of num1 and num2 is " + (num1*num2));
+      Console.WriteLine("The division of num1 and num2 is " + (num1/num2));
+      Console.WriteLine("The modulus of num1 and num2 is " + (num1%num2));
+      Console.WriteLine("num1 before increment: " + num1);
+num1++;
+Console.WriteLine("num1 after increment: " + num1);
+
+Console.WriteLine("num2 before decrement: " + num2);
+num2--;
+Console.WriteLine("num2 after decrement: " + num2);
+
+Console.WriteLine("num1 raised to the power 2 is " + Math.Pow(num1,2));
+
+Console.WriteLine("Absolute value of " + -9 + " is " + Math.Abs(-9));
+
+Console.WriteLine("The square root of num1 is " + Math.Sqrt(num1));
+
+Console.WriteLine("The rounded form of 7.9 is " + Math.Round(7.8));
+      
+      // Input
+      Console.WriteLine();
+      Console.WriteLine("Working with Input");
+      
+      Console.Write("Enter your name: ");
+      string name_input = Console.ReadLine();
+      Console.WriteLine("Hello " + name_input);
+      
+      // Keep the window open until the user exits the window by pressing a key
+      Console.ReadLine();
+    }
+  }
+} 

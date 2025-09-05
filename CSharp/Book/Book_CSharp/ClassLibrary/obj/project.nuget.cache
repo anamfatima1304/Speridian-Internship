@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "dgSpecHash": "xO+U9ylbk2Q=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\anam.fatima\\Desktop\\SperidianInternship\\CSharp\\Book\\Book_CSharp\\ClassLibrary\\ClassLibrary.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\anam.fatima\\.nuget\\packages\\humanizer.core\\2.14.1\\humanizer.core.2.14.1.nupkg.sha512"
+  ],
+  "logs": []
+}

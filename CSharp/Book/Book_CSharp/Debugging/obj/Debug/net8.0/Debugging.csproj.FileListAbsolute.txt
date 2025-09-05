@@ -1,0 +1,144 @@
+C:\Users\anam.fatima\Desktop\Speridian Internship\C#\Book\Book_C#\Debugging\bin\Debug\net8.0\Debugging.exe
+C:\Users\anam.fatima\Desktop\Speridian Internship\C#\Book\Book_C#\Debugging\bin\Debug\net8.0\Debugging.deps.json
+C:\Users\anam.fatima\Desktop\Speridian Internship\C#\Book\Book_C#\Debugging\bin\Debug\net8.0\Debugging.runtimeconfig.json
+C:\Users\anam.fatima\Desktop\Speridian Internship\C#\Book\Book_C#\Debugging\bin\Debug\net8.0\Debugging.dll
+C:\Users\anam.fatima\Desktop\Speridian Internship\C#\Book\Book_C#\Debugging\bin\Debug\net8.0\Debugging.pdb
+C:\Users\anam.fatima\Desktop\Speridian Internship\C#\Book\Book_C#\Debugging\obj\Debug\net8.0\Debugging.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\anam.fatima\Desktop\Speridian Internship\C#\Book\Book_C#\Debugging\obj\Debug\net8.0\Debugging.AssemblyInfoInputs.cache
+C:\Users\anam.fatima\Desktop\Speridian Internship\C#\Book\Book_C#\Debugging\obj\Debug\net8.0\Debugging.AssemblyInfo.cs
+C:\Users\anam.fatima\Desktop\Speridian Internship\C#\Book\Book_C#\Debugging\obj\Debug\net8.0\Debugging.csproj.CoreCompileInputs.cache
+C:\Users\anam.fatima\Desktop\Speridian Internship\C#\Book\Book_C#\Debugging\obj\Debug\net8.0\Debugging.dll
+C:\Users\anam.fatima\Desktop\Speridian Internship\C#\Book\Book_C#\Debugging\obj\Debug\net8.0\refint\Debugging.dll
+C:\Users\anam.fatima\Desktop\Speridian Internship\C#\Book\Book_C#\Debugging\obj\Debug\net8.0\Debugging.pdb
+C:\Users\anam.fatima\Desktop\Speridian Internship\C#\Book\Book_C#\Debugging\obj\Debug\net8.0\Debugging.genruntimeconfig.cache
+C:\Users\anam.fatima\Desktop\Speridian Internship\C#\Book\Book_C#\Debugging\obj\Debug\net8.0\ref\Debugging.dll
+C:\Users\anam.fatima\Desktop\Speridian Internship\C#\Book\Book_C#\Debugging\bin\Debug\net8.0\Microsoft.Extensions.Configuration.dll
+C:\Users\anam.fatima\Desktop\Speridian Internship\C#\Book\Book_C#\Debugging\bin\Debug\net8.0\Microsoft.Extensions.Configuration.Abstractions.dll
+C:\Users\anam.fatima\Desktop\Speridian Internship\C#\Book\Book_C#\Debugging\bin\Debug\net8.0\Microsoft.Extensions.Configuration.Binder.dll
+C:\Users\anam.fatima\Desktop\Speridian Internship\C#\Book\Book_C#\Debugging\bin\Debug\net8.0\Microsoft.Extensions.DependencyInjection.dll
+C:\Users\anam.fatima\Desktop\Speridian Internship\C#\Book\Book_C#\Debugging\bin\Debug\net8.0\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+C:\Users\anam.fatima\Desktop\Speridian Internship\C#\Book\Book_C#\Debugging\bin\Debug\net8.0\Microsoft.Extensions.Logging.dll
+C:\Users\anam.fatima\Desktop\Speridian Internship\C#\Book\Book_C#\Debugging\bin\Debug\net8.0\Microsoft.Extensions.Logging.Abstractions.dll
+C:\Users\anam.fatima\Desktop\Speridian Internship\C#\Book\Book_C#\Debugging\bin\Debug\net8.0\Microsoft.Extensions.Logging.Configuration.dll
+C:\Users\anam.fatima\Desktop\Speridian Internship\C#\Book\Book_C#\Debugging\bin\Debug\net8.0\Microsoft.Extensions.Logging.Console.dll
+C:\Users\anam.fatima\Desktop\Speridian Internship\C#\Book\Book_C#\Debugging\bin\Debug\net8.0\Microsoft.Extensions.Options.dll
+C:\Users\anam.fatima\Desktop\Speridian Internship\C#\Book\Book_C#\Debugging\bin\Debug\net8.0\Microsoft.Extensions.Options.ConfigurationExtensions.dll
+C:\Users\anam.fatima\Desktop\Speridian Internship\C#\Book\Book_C#\Debugging\bin\Debug\net8.0\Microsoft.Extensions.Primitives.dll
+C:\Users\anam.fatima\Desktop\Speridian Internship\C#\Book\Book_C#\Debugging\bin\Debug\net8.0\System.Diagnostics.DiagnosticSource.dll
+C:\Users\anam.fatima\Desktop\Speridian Internship\C#\Book\Book_C#\Debugging\bin\Debug\net8.0\System.IO.Pipelines.dll
+C:\Users\anam.fatima\Desktop\Speridian Internship\C#\Book\Book_C#\Debugging\bin\Debug\net8.0\System.Text.Encodings.Web.dll
+C:\Users\anam.fatima\Desktop\Speridian Internship\C#\Book\Book_C#\Debugging\bin\Debug\net8.0\System.Text.Json.dll
+C:\Users\anam.fatima\Desktop\Speridian Internship\C#\Book\Book_C#\Debugging\bin\Debug\net8.0\runtimes\browser\lib\net8.0\System.Text.Encodings.Web.dll
+C:\Users\anam.fatima\Desktop\Speridian Internship\C#\Book\Book_C#\Debugging\obj\Debug\net8.0\Debugging.csproj.AssemblyReference.cache
+C:\Users\anam.fatima\Desktop\Speridian Internship\C#\Book\Book_C#\Debugging\obj\Debug\net8.0\Debugging.csproj.Up2Date
+C:\Users\anam.fatima\Desktop\SperidianInternship\CSharp\Book\Book_CSharp\Debugging\obj\Debug\net8.0\Debugging.dll
+C:\Users\anam.fatima\Desktop\SperidianInternship\CSharp\Book\Book_CSharp\Debugging\obj\Debug\net8.0\refint\Debugging.dll
+C:\Users\anam.fatima\Desktop\SperidianInternship\CSharp\Book\Book_CSharp\Debugging\obj\Debug\net8.0\Debugging.pdb
+C:\Users\anam.fatima\Desktop\SperidianInternship\CSharp\Book\Book_CSharp\Debugging\obj\Debug\net8.0\Debugging.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\anam.fatima\Desktop\SperidianInternship\CSharp\Book\Book_CSharp\Debugging\obj\Debug\net8.0\Debugging.AssemblyInfoInputs.cache
+C:\Users\anam.fatima\Desktop\SperidianInternship\CSharp\Book\Book_CSharp\Debugging\obj\Debug\net8.0\Debugging.AssemblyInfo.cs
+C:\Users\anam.fatima\Desktop\SperidianInternship\CSharp\Book\Book_CSharp\Debugging\obj\Debug\net8.0\Debugging.csproj.CoreCompileInputs.cache
+C:\Users\anam.fatima\Desktop\SperidianInternship\CSharp\Book\Book_CSharp\Debugging\bin\Debug\net8.0\Debugging.exe
+C:\Users\anam.fatima\Desktop\SperidianInternship\CSharp\Book\Book_CSharp\Debugging\bin\Debug\net8.0\Debugging.deps.json
+C:\Users\anam.fatima\Desktop\SperidianInternship\CSharp\Book\Book_CSharp\Debugging\bin\Debug\net8.0\Debugging.runtimeconfig.json
+C:\Users\anam.fatima\Desktop\SperidianInternship\CSharp\Book\Book_CSharp\Debugging\bin\Debug\net8.0\Debugging.dll
+C:\Users\anam.fatima\Desktop\SperidianInternship\CSharp\Book\Book_CSharp\Debugging\bin\Debug\net8.0\Debugging.pdb
+C:\Users\anam.fatima\Desktop\SperidianInternship\CSharp\Book\Book_CSharp\Debugging\obj\Debug\net8.0\Debugging.genruntimeconfig.cache
+C:\Users\anam.fatima\Desktop\SperidianInternship\CSharp\Book\Book_CSharp\Debugging\obj\Debug\net8.0\ref\Debugging.dll
+C:\Users\anam.fatima\Desktop\SperidianInternship\CSharp\Book\Book_CSharp\Debugging\bin\Debug\net8.0\Microsoft.Extensions.DependencyInjection.dll
+C:\Users\anam.fatima\Desktop\SperidianInternship\CSharp\Book\Book_CSharp\Debugging\bin\Debug\net8.0\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+C:\Users\anam.fatima\Desktop\SperidianInternship\CSharp\Book\Book_CSharp\Debugging\bin\Debug\net8.0\Microsoft.Extensions.Logging.dll
+C:\Users\anam.fatima\Desktop\SperidianInternship\CSharp\Book\Book_CSharp\Debugging\bin\Debug\net8.0\Microsoft.Extensions.Logging.Abstractions.dll
+C:\Users\anam.fatima\Desktop\SperidianInternship\CSharp\Book\Book_CSharp\Debugging\bin\Debug\net8.0\Microsoft.Extensions.Options.dll
+C:\Users\anam.fatima\Desktop\SperidianInternship\CSharp\Book\Book_CSharp\Debugging\bin\Debug\net8.0\Microsoft.Extensions.Primitives.dll
+C:\Users\anam.fatima\Desktop\SperidianInternship\CSharp\Book\Book_CSharp\Debugging\bin\Debug\net8.0\System.Diagnostics.DiagnosticSource.dll
+C:\Users\anam.fatima\Desktop\SperidianInternship\CSharp\Book\Book_CSharp\Debugging\obj\Debug\net8.0\Debugging.csproj.AssemblyReference.cache
+C:\Users\anam.fatima\Desktop\SperidianInternship\CSharp\Book\Book_CSharp\Debugging\obj\Debug\net8.0\Debugging.csproj.Up2Date
+C:\Users\anam.fatima\Desktop\SperidianInternship\CSharp\Book\Book_CSharp\Debugging\bin\Debug\net8.0\Microsoft.Extensions.Configuration.dll
+C:\Users\anam.fatima\Desktop\SperidianInternship\CSharp\Book\Book_CSharp\Debugging\bin\Debug\net8.0\Microsoft.Extensions.Configuration.Abstractions.dll
+C:\Users\anam.fatima\Desktop\SperidianInternship\CSharp\Book\Book_CSharp\Debugging\bin\Debug\net8.0\Microsoft.Extensions.Configuration.Binder.dll
+C:\Users\anam.fatima\Desktop\SperidianInternship\CSharp\Book\Book_CSharp\Debugging\bin\Debug\net8.0\Microsoft.Extensions.Logging.Configuration.dll
+C:\Users\anam.fatima\Desktop\SperidianInternship\CSharp\Book\Book_CSharp\Debugging\bin\Debug\net8.0\Microsoft.Extensions.Logging.Console.dll
+C:\Users\anam.fatima\Desktop\SperidianInternship\CSharp\Book\Book_CSharp\Debugging\bin\Debug\net8.0\Microsoft.Extensions.Options.ConfigurationExtensions.dll
+C:\Users\anam.fatima\Desktop\SperidianInternship\CSharp\Book\Book_CSharp\Debugging\bin\Debug\net8.0\System.IO.Pipelines.dll
+C:\Users\anam.fatima\Desktop\SperidianInternship\CSharp\Book\Book_CSharp\Debugging\bin\Debug\net8.0\System.Text.Encodings.Web.dll
+C:\Users\anam.fatima\Desktop\SperidianInternship\CSharp\Book\Book_CSharp\Debugging\bin\Debug\net8.0\System.Text.Json.dll
+C:\Users\anam.fatima\Desktop\SperidianInternship\CSharp\Book\Book_CSharp\Debugging\bin\Debug\net8.0\runtimes\browser\lib\net8.0\System.Text.Encodings.Web.dll
+C:\Users\anam.fatima\Desktop\SperidianInternship\CSharp\Book\Book_CSharp\Debugging\bin\Debug\net8.0\testhost.dll
+C:\Users\anam.fatima\Desktop\SperidianInternship\CSharp\Book\Book_CSharp\Debugging\bin\Debug\net8.0\testhost.exe
+C:\Users\anam.fatima\Desktop\SperidianInternship\CSharp\Book\Book_CSharp\Debugging\bin\Debug\net8.0\xunit.abstractions.dll
+C:\Users\anam.fatima\Desktop\SperidianInternship\CSharp\Book\Book_CSharp\Debugging\bin\Debug\net8.0\xunit.runner.visualstudio.testadapter.dll
+C:\Users\anam.fatima\Desktop\SperidianInternship\CSharp\Book\Book_CSharp\Debugging\bin\Debug\net8.0\Microsoft.VisualStudio.CodeCoverage.Shim.dll
+C:\Users\anam.fatima\Desktop\SperidianInternship\CSharp\Book\Book_CSharp\Debugging\bin\Debug\net8.0\Microsoft.TestPlatform.CoreUtilities.dll
+C:\Users\anam.fatima\Desktop\SperidianInternship\CSharp\Book\Book_CSharp\Debugging\bin\Debug\net8.0\Microsoft.TestPlatform.PlatformAbstractions.dll
+C:\Users\anam.fatima\Desktop\SperidianInternship\CSharp\Book\Book_CSharp\Debugging\bin\Debug\net8.0\Microsoft.VisualStudio.TestPlatform.ObjectModel.dll
+C:\Users\anam.fatima\Desktop\SperidianInternship\CSharp\Book\Book_CSharp\Debugging\bin\Debug\net8.0\Microsoft.TestPlatform.CommunicationUtilities.dll
+C:\Users\anam.fatima\Desktop\SperidianInternship\CSharp\Book\Book_CSharp\Debugging\bin\Debug\net8.0\Microsoft.TestPlatform.CrossPlatEngine.dll
+C:\Users\anam.fatima\Desktop\SperidianInternship\CSharp\Book\Book_CSharp\Debugging\bin\Debug\net8.0\Microsoft.TestPlatform.Utilities.dll
+C:\Users\anam.fatima\Desktop\SperidianInternship\CSharp\Book\Book_CSharp\Debugging\bin\Debug\net8.0\Microsoft.VisualStudio.TestPlatform.Common.dll
+C:\Users\anam.fatima\Desktop\SperidianInternship\CSharp\Book\Book_CSharp\Debugging\bin\Debug\net8.0\Newtonsoft.Json.dll
+C:\Users\anam.fatima\Desktop\SperidianInternship\CSharp\Book\Book_CSharp\Debugging\bin\Debug\net8.0\cs\Microsoft.TestPlatform.CoreUtilities.resources.dll
+C:\Users\anam.fatima\Desktop\SperidianInternship\CSharp\Book\Book_CSharp\Debugging\bin\Debug\net8.0\cs\Microsoft.VisualStudio.TestPlatform.ObjectModel.resources.dll
+C:\Users\anam.fatima\Desktop\SperidianInternship\CSharp\Book\Book_CSharp\Debugging\bin\Debug\net8.0\de\Microsoft.TestPlatform.CoreUtilities.resources.dll
+C:\Users\anam.fatima\Desktop\SperidianInternship\CSharp\Book\Book_CSharp\Debugging\bin\Debug\net8.0\de\Microsoft.VisualStudio.TestPlatform.ObjectModel.resources.dll
+C:\Users\anam.fatima\Desktop\SperidianInternship\CSharp\Book\Book_CSharp\Debugging\bin\Debug\net8.0\es\Microsoft.TestPlatform.CoreUtilities.resources.dll
+C:\Users\anam.fatima\Desktop\SperidianInternship\CSharp\Book\Book_CSharp\Debugging\bin\Debug\net8.0\es\Microsoft.VisualStudio.TestPlatform.ObjectModel.resources.dll
+C:\Users\anam.fatima\Desktop\SperidianInternship\CSharp\Book\Book_CSharp\Debugging\bin\Debug\net8.0\fr\Microsoft.TestPlatform.CoreUtilities.resources.dll
+C:\Users\anam.fatima\Desktop\SperidianInternship\CSharp\Book\Book_CSharp\Debugging\bin\Debug\net8.0\fr\Microsoft.VisualStudio.TestPlatform.ObjectModel.resources.dll
+C:\Users\anam.fatima\Desktop\SperidianInternship\CSharp\Book\Book_CSharp\Debugging\bin\Debug\net8.0\it\Microsoft.TestPlatform.CoreUtilities.resources.dll
+C:\Users\anam.fatima\Desktop\SperidianInternship\CSharp\Book\Book_CSharp\Debugging\bin\Debug\net8.0\it\Microsoft.VisualStudio.TestPlatform.ObjectModel.resources.dll
+C:\Users\anam.fatima\Desktop\SperidianInternship\CSharp\Book\Book_CSharp\Debugging\bin\Debug\net8.0\ja\Microsoft.TestPlatform.CoreUtilities.resources.dll
+C:\Users\anam.fatima\Desktop\SperidianInternship\CSharp\Book\Book_CSharp\Debugging\bin\Debug\net8.0\ja\Microsoft.VisualStudio.TestPlatform.ObjectModel.resources.dll
+C:\Users\anam.fatima\Desktop\SperidianInternship\CSharp\Book\Book_CSharp\Debugging\bin\Debug\net8.0\ko\Microsoft.TestPlatform.CoreUtilities.resources.dll
+C:\Users\anam.fatima\Desktop\SperidianInternship\CSharp\Book\Book_CSharp\Debugging\bin\Debug\net8.0\ko\Microsoft.VisualStudio.TestPlatform.ObjectModel.resources.dll
+C:\Users\anam.fatima\Desktop\SperidianInternship\CSharp\Book\Book_CSharp\Debugging\bin\Debug\net8.0\pl\Microsoft.TestPlatform.CoreUtilities.resources.dll
+C:\Users\anam.fatima\Desktop\SperidianInternship\CSharp\Book\Book_CSharp\Debugging\bin\Debug\net8.0\pl\Microsoft.VisualStudio.TestPlatform.ObjectModel.resources.dll
+C:\Users\anam.fatima\Desktop\SperidianInternship\CSharp\Book\Book_CSharp\Debugging\bin\Debug\net8.0\pt-BR\Microsoft.TestPlatform.CoreUtilities.resources.dll
+C:\Users\anam.fatima\Desktop\SperidianInternship\CSharp\Book\Book_CSharp\Debugging\bin\Debug\net8.0\pt-BR\Microsoft.VisualStudio.TestPlatform.ObjectModel.resources.dll
+C:\Users\anam.fatima\Desktop\SperidianInternship\CSharp\Book\Book_CSharp\Debugging\bin\Debug\net8.0\ru\Microsoft.TestPlatform.CoreUtilities.resources.dll
+C:\Users\anam.fatima\Desktop\SperidianInternship\CSharp\Book\Book_CSharp\Debugging\bin\Debug\net8.0\ru\Microsoft.VisualStudio.TestPlatform.ObjectModel.resources.dll
+C:\Users\anam.fatima\Desktop\SperidianInternship\CSharp\Book\Book_CSharp\Debugging\bin\Debug\net8.0\tr\Microsoft.TestPlatform.CoreUtilities.resources.dll
+C:\Users\anam.fatima\Desktop\SperidianInternship\CSharp\Book\Book_CSharp\Debugging\bin\Debug\net8.0\tr\Microsoft.VisualStudio.TestPlatform.ObjectModel.resources.dll
+C:\Users\anam.fatima\Desktop\SperidianInternship\CSharp\Book\Book_CSharp\Debugging\bin\Debug\net8.0\zh-Hans\Microsoft.TestPlatform.CoreUtilities.resources.dll
+C:\Users\anam.fatima\Desktop\SperidianInternship\CSharp\Book\Book_CSharp\Debugging\bin\Debug\net8.0\zh-Hans\Microsoft.VisualStudio.TestPlatform.ObjectModel.resources.dll
+C:\Users\anam.fatima\Desktop\SperidianInternship\CSharp\Book\Book_CSharp\Debugging\bin\Debug\net8.0\zh-Hant\Microsoft.TestPlatform.CoreUtilities.resources.dll
+C:\Users\anam.fatima\Desktop\SperidianInternship\CSharp\Book\Book_CSharp\Debugging\bin\Debug\net8.0\zh-Hant\Microsoft.VisualStudio.TestPlatform.ObjectModel.resources.dll
+C:\Users\anam.fatima\Desktop\SperidianInternship\CSharp\Book\Book_CSharp\Debugging\bin\Debug\net8.0\cs\Microsoft.TestPlatform.CommunicationUtilities.resources.dll
+C:\Users\anam.fatima\Desktop\SperidianInternship\CSharp\Book\Book_CSharp\Debugging\bin\Debug\net8.0\cs\Microsoft.TestPlatform.CrossPlatEngine.resources.dll
+C:\Users\anam.fatima\Desktop\SperidianInternship\CSharp\Book\Book_CSharp\Debugging\bin\Debug\net8.0\cs\Microsoft.VisualStudio.TestPlatform.Common.resources.dll
+C:\Users\anam.fatima\Desktop\SperidianInternship\CSharp\Book\Book_CSharp\Debugging\bin\Debug\net8.0\de\Microsoft.TestPlatform.CommunicationUtilities.resources.dll
+C:\Users\anam.fatima\Desktop\SperidianInternship\CSharp\Book\Book_CSharp\Debugging\bin\Debug\net8.0\de\Microsoft.TestPlatform.CrossPlatEngine.resources.dll
+C:\Users\anam.fatima\Desktop\SperidianInternship\CSharp\Book\Book_CSharp\Debugging\bin\Debug\net8.0\de\Microsoft.VisualStudio.TestPlatform.Common.resources.dll
+C:\Users\anam.fatima\Desktop\SperidianInternship\CSharp\Book\Book_CSharp\Debugging\bin\Debug\net8.0\es\Microsoft.TestPlatform.CommunicationUtilities.resources.dll
+C:\Users\anam.fatima\Desktop\SperidianInternship\CSharp\Book\Book_CSharp\Debugging\bin\Debug\net8.0\es\Microsoft.TestPlatform.CrossPlatEngine.resources.dll
+C:\Users\anam.fatima\Desktop\SperidianInternship\CSharp\Book\Book_CSharp\Debugging\bin\Debug\net8.0\es\Microsoft.VisualStudio.TestPlatform.Common.resources.dll
+C:\Users\anam.fatima\Desktop\SperidianInternship\CSharp\Book\Book_CSharp\Debugging\bin\Debug\net8.0\fr\Microsoft.TestPlatform.CommunicationUtilities.resources.dll
+C:\Users\anam.fatima\Desktop\SperidianInternship\CSharp\Book\Book_CSharp\Debugging\bin\Debug\net8.0\fr\Microsoft.TestPlatform.CrossPlatEngine.resources.dll
+C:\Users\anam.fatima\Desktop\SperidianInternship\CSharp\Book\Book_CSharp\Debugging\bin\Debug\net8.0\fr\Microsoft.VisualStudio.TestPlatform.Common.resources.dll
+C:\Users\anam.fatima\Desktop\SperidianInternship\CSharp\Book\Book_CSharp\Debugging\bin\Debug\net8.0\it\Microsoft.TestPlatform.CommunicationUtilities.resources.dll
+C:\Users\anam.fatima\Desktop\SperidianInternship\CSharp\Book\Book_CSharp\Debugging\bin\Debug\net8.0\it\Microsoft.TestPlatform.CrossPlatEngine.resources.dll
+C:\Users\anam.fatima\Desktop\SperidianInternship\CSharp\Book\Book_CSharp\Debugging\bin\Debug\net8.0\it\Microsoft.VisualStudio.TestPlatform.Common.resources.dll
+C:\Users\anam.fatima\Desktop\SperidianInternship\CSharp\Book\Book_CSharp\Debugging\bin\Debug\net8.0\ja\Microsoft.TestPlatform.CommunicationUtilities.resources.dll
+C:\Users\anam.fatima\Desktop\SperidianInternship\CSharp\Book\Book_CSharp\Debugging\bin\Debug\net8.0\ja\Microsoft.TestPlatform.CrossPlatEngine.resources.dll
+C:\Users\anam.fatima\Desktop\SperidianInternship\CSharp\Book\Book_CSharp\Debugging\bin\Debug\net8.0\ja\Microsoft.VisualStudio.TestPlatform.Common.resources.dll
+C:\Users\anam.fatima\Desktop\SperidianInternship\CSharp\Book\Book_CSharp\Debugging\bin\Debug\net8.0\ko\Microsoft.TestPlatform.CommunicationUtilities.resources.dll
+C:\Users\anam.fatima\Desktop\SperidianInternship\CSharp\Book\Book_CSharp\Debugging\bin\Debug\net8.0\ko\Microsoft.TestPlatform.CrossPlatEngine.resources.dll
+C:\Users\anam.fatima\Desktop\SperidianInternship\CSharp\Book\Book_CSharp\Debugging\bin\Debug\net8.0\ko\Microsoft.VisualStudio.TestPlatform.Common.resources.dll
+C:\Users\anam.fatima\Desktop\SperidianInternship\CSharp\Book\Book_CSharp\Debugging\bin\Debug\net8.0\pl\Microsoft.TestPlatform.CommunicationUtilities.resources.dll
+C:\Users\anam.fatima\Desktop\SperidianInternship\CSharp\Book\Book_CSharp\Debugging\bin\Debug\net8.0\pl\Microsoft.TestPlatform.CrossPlatEngine.resources.dll
+C:\Users\anam.fatima\Desktop\SperidianInternship\CSharp\Book\Book_CSharp\Debugging\bin\Debug\net8.0\pl\Microsoft.VisualStudio.TestPlatform.Common.resources.dll
+C:\Users\anam.fatima\Desktop\SperidianInternship\CSharp\Book\Book_CSharp\Debugging\bin\Debug\net8.0\pt-BR\Microsoft.TestPlatform.CommunicationUtilities.resources.dll
+C:\Users\anam.fatima\Desktop\SperidianInternship\CSharp\Book\Book_CSharp\Debugging\bin\Debug\net8.0\pt-BR\Microsoft.TestPlatform.CrossPlatEngine.resources.dll
+C:\Users\anam.fatima\Desktop\SperidianInternship\CSharp\Book\Book_CSharp\Debugging\bin\Debug\net8.0\pt-BR\Microsoft.VisualStudio.TestPlatform.Common.resources.dll
+C:\Users\anam.fatima\Desktop\SperidianInternship\CSharp\Book\Book_CSharp\Debugging\bin\Debug\net8.0\ru\Microsoft.TestPlatform.CommunicationUtilities.resources.dll
+C:\Users\anam.fatima\Desktop\SperidianInternship\CSharp\Book\Book_CSharp\Debugging\bin\Debug\net8.0\ru\Microsoft.TestPlatform.CrossPlatEngine.resources.dll
+C:\Users\anam.fatima\Desktop\SperidianInternship\CSharp\Book\Book_CSharp\Debugging\bin\Debug\net8.0\ru\Microsoft.VisualStudio.TestPlatform.Common.resources.dll
+C:\Users\anam.fatima\Desktop\SperidianInternship\CSharp\Book\Book_CSharp\Debugging\bin\Debug\net8.0\tr\Microsoft.TestPlatform.CommunicationUtilities.resources.dll
+C:\Users\anam.fatima\Desktop\SperidianInternship\CSharp\Book\Book_CSharp\Debugging\bin\Debug\net8.0\tr\Microsoft.TestPlatform.CrossPlatEngine.resources.dll
+C:\Users\anam.fatima\Desktop\SperidianInternship\CSharp\Book\Book_CSharp\Debugging\bin\Debug\net8.0\tr\Microsoft.VisualStudio.TestPlatform.Common.resources.dll
+C:\Users\anam.fatima\Desktop\SperidianInternship\CSharp\Book\Book_CSharp\Debugging\bin\Debug\net8.0\zh-Hans\Microsoft.TestPlatform.CommunicationUtilities.resources.dll
+C:\Users\anam.fatima\Desktop\SperidianInternship\CSharp\Book\Book_CSharp\Debugging\bin\Debug\net8.0\zh-Hans\Microsoft.TestPlatform.CrossPlatEngine.resources.dll
+C:\Users\anam.fatima\Desktop\SperidianInternship\CSharp\Book\Book_CSharp\Debugging\bin\Debug\net8.0\zh-Hans\Microsoft.VisualStudio.TestPlatform.Common.resources.dll
+C:\Users\anam.fatima\Desktop\SperidianInternship\CSharp\Book\Book_CSharp\Debugging\bin\Debug\net8.0\zh-Hant\Microsoft.TestPlatform.CommunicationUtilities.resources.dll
+C:\Users\anam.fatima\Desktop\SperidianInternship\CSharp\Book\Book_CSharp\Debugging\bin\Debug\net8.0\zh-Hant\Microsoft.TestPlatform.CrossPlatEngine.resources.dll
+C:\Users\anam.fatima\Desktop\SperidianInternship\CSharp\Book\Book_CSharp\Debugging\bin\Debug\net8.0\zh-Hant\Microsoft.VisualStudio.TestPlatform.Common.resources.dll

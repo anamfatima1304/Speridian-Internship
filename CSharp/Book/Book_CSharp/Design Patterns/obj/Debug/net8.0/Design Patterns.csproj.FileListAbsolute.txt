@@ -1,0 +1,14 @@
+C:\Users\anam.fatima\Desktop\SperidianInternship\CSharp\Book\Book_CSharp\Design Patterns\bin\Debug\net8.0\Design Patterns.exe
+C:\Users\anam.fatima\Desktop\SperidianInternship\CSharp\Book\Book_CSharp\Design Patterns\bin\Debug\net8.0\Design Patterns.deps.json
+C:\Users\anam.fatima\Desktop\SperidianInternship\CSharp\Book\Book_CSharp\Design Patterns\bin\Debug\net8.0\Design Patterns.runtimeconfig.json
+C:\Users\anam.fatima\Desktop\SperidianInternship\CSharp\Book\Book_CSharp\Design Patterns\bin\Debug\net8.0\Design Patterns.dll
+C:\Users\anam.fatima\Desktop\SperidianInternship\CSharp\Book\Book_CSharp\Design Patterns\bin\Debug\net8.0\Design Patterns.pdb
+C:\Users\anam.fatima\Desktop\SperidianInternship\CSharp\Book\Book_CSharp\Design Patterns\obj\Debug\net8.0\Design Patterns.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\anam.fatima\Desktop\SperidianInternship\CSharp\Book\Book_CSharp\Design Patterns\obj\Debug\net8.0\Design Patterns.AssemblyInfoInputs.cache
+C:\Users\anam.fatima\Desktop\SperidianInternship\CSharp\Book\Book_CSharp\Design Patterns\obj\Debug\net8.0\Design Patterns.AssemblyInfo.cs
+C:\Users\anam.fatima\Desktop\SperidianInternship\CSharp\Book\Book_CSharp\Design Patterns\obj\Debug\net8.0\Design Patterns.csproj.CoreCompileInputs.cache
+C:\Users\anam.fatima\Desktop\SperidianInternship\CSharp\Book\Book_CSharp\Design Patterns\obj\Debug\net8.0\Design Patterns.dll
+C:\Users\anam.fatima\Desktop\SperidianInternship\CSharp\Book\Book_CSharp\Design Patterns\obj\Debug\net8.0\refint\Design Patterns.dll
+C:\Users\anam.fatima\Desktop\SperidianInternship\CSharp\Book\Book_CSharp\Design Patterns\obj\Debug\net8.0\Design Patterns.pdb
+C:\Users\anam.fatima\Desktop\SperidianInternship\CSharp\Book\Book_CSharp\Design Patterns\obj\Debug\net8.0\Design Patterns.genruntimeconfig.cache
+C:\Users\anam.fatima\Desktop\SperidianInternship\CSharp\Book\Book_CSharp\Design Patterns\obj\Debug\net8.0\ref\Design Patterns.dll

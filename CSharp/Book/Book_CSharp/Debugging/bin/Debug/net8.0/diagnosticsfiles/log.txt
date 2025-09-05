@@ -1,0 +1,21 @@
+Processing Book ID: 2, Pages: 200, Title: Demo 1
+Running Total: 200
+Processing Book ID: 3, Pages: 300, Title: Demo 1
+Running Total: 500
+Processing Book ID: 2, Pages: 200, Title: Demo 1
+Running Total: 200
+Processing Book ID: 3, Pages: 300, Title: Demo 1
+Running Total: 500
+Processing Book ID: 2, Pages: 200, Title: Demo 1
+Running Total: 200
+Processing Book ID: 3, Pages: 300, Title: Demo 1
+Running Total: 500
+Processing Book ID: 2, Pages: 200, Title: Demo 1
+Running Total: 200
+Processing Book ID: 3, Pages: 300, Title: Demo 1
+Running Total: 500
+Processing Book ID: 2, Pages: 200, Title: Demo 1
+Running Total: 200
+Processing Book ID: 3, Pages: 300, Title: Demo 1
+Running Total: 500
+Fail: Book must have more than 0 pages. 

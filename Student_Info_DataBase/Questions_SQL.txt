@@ -1,0 +1,9 @@
+-- Can views work like actual tables? Can we apply all the functions on it or not?
+
+-- Difference between stored procedure and views???
+
+-- use of decimal and float?
+
+-- Difference between Now and Getdate?
+
+-- Use of GUID

@@ -1,0 +1,17 @@
+C:\Users\anam.fatima\Desktop\SperidianInternship\CSharp\Book\Book_CSharp\ClassLibrary\bin\Debug\net8.0\ClassLibrary.exe
+C:\Users\anam.fatima\Desktop\SperidianInternship\CSharp\Book\Book_CSharp\ClassLibrary\bin\Debug\net8.0\ClassLibrary.deps.json
+C:\Users\anam.fatima\Desktop\SperidianInternship\CSharp\Book\Book_CSharp\ClassLibrary\bin\Debug\net8.0\ClassLibrary.runtimeconfig.json
+C:\Users\anam.fatima\Desktop\SperidianInternship\CSharp\Book\Book_CSharp\ClassLibrary\bin\Debug\net8.0\ClassLibrary.dll
+C:\Users\anam.fatima\Desktop\SperidianInternship\CSharp\Book\Book_CSharp\ClassLibrary\bin\Debug\net8.0\ClassLibrary.pdb
+C:\Users\anam.fatima\Desktop\SperidianInternship\CSharp\Book\Book_CSharp\ClassLibrary\bin\Debug\net8.0\Humanizer.dll
+C:\Users\anam.fatima\Desktop\SperidianInternship\CSharp\Book\Book_CSharp\ClassLibrary\obj\Debug\net8.0\ClassLibrary.csproj.AssemblyReference.cache
+C:\Users\anam.fatima\Desktop\SperidianInternship\CSharp\Book\Book_CSharp\ClassLibrary\obj\Debug\net8.0\ClassLibrary.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\anam.fatima\Desktop\SperidianInternship\CSharp\Book\Book_CSharp\ClassLibrary\obj\Debug\net8.0\ClassLibrary.AssemblyInfoInputs.cache
+C:\Users\anam.fatima\Desktop\SperidianInternship\CSharp\Book\Book_CSharp\ClassLibrary\obj\Debug\net8.0\ClassLibrary.AssemblyInfo.cs
+C:\Users\anam.fatima\Desktop\SperidianInternship\CSharp\Book\Book_CSharp\ClassLibrary\obj\Debug\net8.0\ClassLibrary.csproj.CoreCompileInputs.cache
+C:\Users\anam.fatima\Desktop\SperidianInternship\CSharp\Book\Book_CSharp\ClassLibrary\obj\Debug\net8.0\ClassLib.939BCD28.Up2Date
+C:\Users\anam.fatima\Desktop\SperidianInternship\CSharp\Book\Book_CSharp\ClassLibrary\obj\Debug\net8.0\ClassLibrary.dll
+C:\Users\anam.fatima\Desktop\SperidianInternship\CSharp\Book\Book_CSharp\ClassLibrary\obj\Debug\net8.0\refint\ClassLibrary.dll
+C:\Users\anam.fatima\Desktop\SperidianInternship\CSharp\Book\Book_CSharp\ClassLibrary\obj\Debug\net8.0\ClassLibrary.pdb
+C:\Users\anam.fatima\Desktop\SperidianInternship\CSharp\Book\Book_CSharp\ClassLibrary\obj\Debug\net8.0\ClassLibrary.genruntimeconfig.cache
+C:\Users\anam.fatima\Desktop\SperidianInternship\CSharp\Book\Book_CSharp\ClassLibrary\obj\Debug\net8.0\ref\ClassLibrary.dll

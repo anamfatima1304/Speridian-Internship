@@ -1,0 +1,34 @@
+C:\Users\anam.fatima\Desktop\Speridian Internship\C#\Book\Book_C#\Fundamentals\bin\Debug\net8.0\Fundamentals.exe
+C:\Users\anam.fatima\Desktop\Speridian Internship\C#\Book\Book_C#\Fundamentals\bin\Debug\net8.0\Fundamentals.deps.json
+C:\Users\anam.fatima\Desktop\Speridian Internship\C#\Book\Book_C#\Fundamentals\bin\Debug\net8.0\Fundamentals.runtimeconfig.json
+C:\Users\anam.fatima\Desktop\Speridian Internship\C#\Book\Book_C#\Fundamentals\bin\Debug\net8.0\Fundamentals.dll
+C:\Users\anam.fatima\Desktop\Speridian Internship\C#\Book\Book_C#\Fundamentals\bin\Debug\net8.0\Fundamentals.pdb
+C:\Users\anam.fatima\Desktop\Speridian Internship\C#\Book\Book_C#\Fundamentals\bin\Debug\net8.0\Newtonsoft.Json.dll
+C:\Users\anam.fatima\Desktop\Speridian Internship\C#\Book\Book_C#\Fundamentals\obj\Debug\net8.0\Fundamentals.csproj.AssemblyReference.cache
+C:\Users\anam.fatima\Desktop\Speridian Internship\C#\Book\Book_C#\Fundamentals\obj\Debug\net8.0\Fundamentals.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\anam.fatima\Desktop\Speridian Internship\C#\Book\Book_C#\Fundamentals\obj\Debug\net8.0\Fundamentals.AssemblyInfoInputs.cache
+C:\Users\anam.fatima\Desktop\Speridian Internship\C#\Book\Book_C#\Fundamentals\obj\Debug\net8.0\Fundamentals.AssemblyInfo.cs
+C:\Users\anam.fatima\Desktop\Speridian Internship\C#\Book\Book_C#\Fundamentals\obj\Debug\net8.0\Fundamentals.csproj.CoreCompileInputs.cache
+C:\Users\anam.fatima\Desktop\Speridian Internship\C#\Book\Book_C#\Fundamentals\obj\Debug\net8.0\Fundamen.BE564E50.Up2Date
+C:\Users\anam.fatima\Desktop\Speridian Internship\C#\Book\Book_C#\Fundamentals\obj\Debug\net8.0\Fundamentals.dll
+C:\Users\anam.fatima\Desktop\Speridian Internship\C#\Book\Book_C#\Fundamentals\obj\Debug\net8.0\refint\Fundamentals.dll
+C:\Users\anam.fatima\Desktop\Speridian Internship\C#\Book\Book_C#\Fundamentals\obj\Debug\net8.0\Fundamentals.pdb
+C:\Users\anam.fatima\Desktop\Speridian Internship\C#\Book\Book_C#\Fundamentals\obj\Debug\net8.0\Fundamentals.genruntimeconfig.cache
+C:\Users\anam.fatima\Desktop\Speridian Internship\C#\Book\Book_C#\Fundamentals\obj\Debug\net8.0\ref\Fundamentals.dll
+C:\Users\anam.fatima\Desktop\SperidianInternship\CSharp\Book\Book_CSharp\Fundamentals\obj\Debug\net8.0\Fundamentals.dll
+C:\Users\anam.fatima\Desktop\SperidianInternship\CSharp\Book\Book_CSharp\Fundamentals\obj\Debug\net8.0\refint\Fundamentals.dll
+C:\Users\anam.fatima\Desktop\SperidianInternship\CSharp\Book\Book_CSharp\Fundamentals\obj\Debug\net8.0\Fundamentals.pdb
+C:\Users\anam.fatima\Desktop\SperidianInternship\CSharp\Book\Book_CSharp\Fundamentals\bin\Debug\net8.0\Fundamentals.exe
+C:\Users\anam.fatima\Desktop\SperidianInternship\CSharp\Book\Book_CSharp\Fundamentals\bin\Debug\net8.0\Fundamentals.deps.json
+C:\Users\anam.fatima\Desktop\SperidianInternship\CSharp\Book\Book_CSharp\Fundamentals\bin\Debug\net8.0\Fundamentals.runtimeconfig.json
+C:\Users\anam.fatima\Desktop\SperidianInternship\CSharp\Book\Book_CSharp\Fundamentals\bin\Debug\net8.0\Fundamentals.dll
+C:\Users\anam.fatima\Desktop\SperidianInternship\CSharp\Book\Book_CSharp\Fundamentals\bin\Debug\net8.0\Fundamentals.pdb
+C:\Users\anam.fatima\Desktop\SperidianInternship\CSharp\Book\Book_CSharp\Fundamentals\bin\Debug\net8.0\Newtonsoft.Json.dll
+C:\Users\anam.fatima\Desktop\SperidianInternship\CSharp\Book\Book_CSharp\Fundamentals\obj\Debug\net8.0\Fundamentals.csproj.AssemblyReference.cache
+C:\Users\anam.fatima\Desktop\SperidianInternship\CSharp\Book\Book_CSharp\Fundamentals\obj\Debug\net8.0\Fundamentals.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\anam.fatima\Desktop\SperidianInternship\CSharp\Book\Book_CSharp\Fundamentals\obj\Debug\net8.0\Fundamentals.AssemblyInfoInputs.cache
+C:\Users\anam.fatima\Desktop\SperidianInternship\CSharp\Book\Book_CSharp\Fundamentals\obj\Debug\net8.0\Fundamentals.AssemblyInfo.cs
+C:\Users\anam.fatima\Desktop\SperidianInternship\CSharp\Book\Book_CSharp\Fundamentals\obj\Debug\net8.0\Fundamentals.csproj.CoreCompileInputs.cache
+C:\Users\anam.fatima\Desktop\SperidianInternship\CSharp\Book\Book_CSharp\Fundamentals\obj\Debug\net8.0\Fundamen.BE564E50.Up2Date
+C:\Users\anam.fatima\Desktop\SperidianInternship\CSharp\Book\Book_CSharp\Fundamentals\obj\Debug\net8.0\Fundamentals.genruntimeconfig.cache
+C:\Users\anam.fatima\Desktop\SperidianInternship\CSharp\Book\Book_CSharp\Fundamentals\obj\Debug\net8.0\ref\Fundamentals.dll

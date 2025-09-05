@@ -1,0 +1,118 @@
+using System;
+
+class Program
+{
+    static void Main(string[] args)
+    {
+        // 1. Arrays
+        string[] fruits = { "Apple", "Banana", "Cherry" };
+        Console.WriteLine(fruits[0]);
+        fruits[2] = "Mango";
+
+        // 2. Methods
+        GreetUser("Anam");
+        int number = 4;
+		int cubed = Cube(number);
+    	Console.WriteLine("The cube of " + number + " is " + cubed);
+        
+        // 3. If-Else
+        int age = 18;
+        if (age >= 18)
+        {
+            Console.WriteLine("You are eligible to vote.");
+        }
+        else
+        {
+            Console.WriteLine("You are not eligible to vote yet.");
+        }
+        
+         // 4. Switch Method
+        int dayNum = 3;
+        string dayName = GetDayOfWeek(dayNum);
+        Console.WriteLine("Day " + dayNum + " is " + dayName);
+        
+        // 4. While Loop
+        int i = 1;
+        Console.WriteLine("Printing numbers from 1 to 5 using while loop:");
+        while (i <= 5)
+        {
+            Console.WriteLine(i);
+            i++;
+        }
+        
+        // 5. For Loop
+        Console.WriteLine("Printing numbers from 1 to 5 using for loop:");
+        for (i = 1; i <= 5; i++)
+        {
+            Console.WriteLine(i);
+        }
+        
+        // 5. 2D Array Loop
+        Console.WriteLine("Working with 2D Array");
+        int[,] numberGrid = {
+        {2,3},{4,5},{6,7}
+        };
+        
+        int[,] numberGrid2 = new int[2,3];
+        
+        // 6. Exception  Handling
+        try
+        {
+        	int zero = 0;
+            int result = 7 / zero;
+            Console.WriteLine("Result: " + result);
+        }
+        catch (DivideByZeroException e)
+        {
+            Console.WriteLine("Error: Cannot divide by zero!");
+            Console.WriteLine(e.Message);
+        }
+        finally
+        {
+        Console.WriteLine("Program in finally continues after exception handling.");
+        }
+    }
+
+    static void GreetUser(string name)
+    {
+        Console.WriteLine("Hello, " + name + "! Welcome.");
+    }
+    
+    static int Cube(int num)
+    {
+        return num * num * num;
+    }
+    
+    static string GetDayOfWeek(int dayNumber)
+    {
+    	string dayName;
+        switch (dayNumber)
+        {
+            case 1:
+                dayName = "Monday";
+                break;
+            case 2:
+                dayName = "Tuesday";
+                break;
+            case 3:
+                dayName = "Wednesday";
+                break;
+            case 4:
+                dayName = "Thursday";
+                break;
+            case 5:
+                dayName = "Friday";
+                break;
+            case 6:
+                dayName = "Saturday";
+                break;
+            case 7:
+                dayName = "Sunday";
+                break;
+            default:
+                dayName = "Invalid day number";
+                break;
+        }
+        return dayName;
+    }
+}

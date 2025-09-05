@@ -1,0 +1,10 @@
+Type:Textbook;Id:1;Title:Physics Essentials;Author:Paul Tippens;Pages:512;Price:35.50;Currency:USD;Published:2022-01-10;Genre:Science;Available:True;Subject:Physics;EducationalLevel:University
+Type:EBook;Id:2;Title:Clean Code;Author:Robert C. Martin;Pages:464;Price:15.99;Currency:USD;Published:2008-08-11;Genre:SelfHelp;Available:True;FileSizeMB:3.5;ReaderDevice:Kindle
+Type:Novel;Id:3;Title:The Great Gatsby;Author:F. Scott Fitzgerald;Pages:180;Price:9.99;Currency:USD;Published:1925-04-10;Genre:Fiction;Available:True;Protagonist:Jay Gatsby;NarrativeStyle:FirstPerson
+Type:Textbook;Id:4;Title:Introduction to Algorithms;Author:Thomas H. Cormen;Pages:1312;Price:90.00;Currency:USD;Published:2009-07-31;Genre:Science;Available:False;Subject:Computer Science;EducationalLevel:Graduate
+Type:EBook;Id:5;Title:The Pragmatic Programmer;Author:Andy Hunt;Pages:352;Price:12.99;Currency:USD;Published:1999-10-30;Genre:NonFiction;Available:True;FileSizeMB:2.1;ReaderDevice:AdobeReader
+Type:Novel;Id:6;Title:To Kill a Mockingbird;Author:Harper Lee;Pages:281;Price:8.50;Currency:USD;Published:1960-07-11;Genre:Fiction;Available:True;Protagonist:Scout Finch;NarrativeStyle:FirstPerson
+Type:Textbook;Id:7;Title:Modern Chemistry;Author:Raymond Chang;Pages:1050;Price:42.75;Currency:USD;Published:2016-09-15;Genre:Science;Available:True;Subject:Chemistry;EducationalLevel:HighSchool
+Type:EBook;Id:8;Title:Zero to One;Author:Peter Thiel;Pages:224;Price:10.00;Currency:USD;Published:2014-09-16;Genre:NonFiction;Available:True;FileSizeMB:1.8;ReaderDevice:Kobo
+Type:Novel;Id:9;Title:1984;Author:George Orwell;Pages:328;Price:7.25;Currency:GBP;Published:1949-06-08;Genre:Fantasy;Available:False;Protagonist:Winston Smith;NarrativeStyle:ThirdPerson
+Type:Textbook;Id:10;Title:Biology Basics;Author:Neil Campbell;Pages:900;Price:48.99;Currency:USD;Published:2018-03-01;Genre:Science;Available:True;Subject:Biology;EducationalLevel:College
